@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ===== Responsive helpers ===== */
+.container {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 768px以下（スマホ/小さめタブレット） */
+@media (max-width: 768px) {
+  /* Header：真ん中のナビは隠して右のボタンだけ残す */
+  .hide-mobile {
+    display: none !important;
+  }
+
+  /* Hero：タイトルを小さく、余白も縮める */
+  .hero-title {
+    font-size: 32px !important;
+    line-height: 1.2 !important;
+  }
+  .hero-pad {
+    padding-top: 56px !important;
+    padding-bottom: 56px !important;
+  }
+
+  /* 3カラム → 1カラム */
+  .grid-3 {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* ボタン：縦積みにして幅100% */
+  .stack {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+  .stack > a,
+  .stack > button {
+    width: 100% !important;
+    text-align: center !important;
+  }
+}
